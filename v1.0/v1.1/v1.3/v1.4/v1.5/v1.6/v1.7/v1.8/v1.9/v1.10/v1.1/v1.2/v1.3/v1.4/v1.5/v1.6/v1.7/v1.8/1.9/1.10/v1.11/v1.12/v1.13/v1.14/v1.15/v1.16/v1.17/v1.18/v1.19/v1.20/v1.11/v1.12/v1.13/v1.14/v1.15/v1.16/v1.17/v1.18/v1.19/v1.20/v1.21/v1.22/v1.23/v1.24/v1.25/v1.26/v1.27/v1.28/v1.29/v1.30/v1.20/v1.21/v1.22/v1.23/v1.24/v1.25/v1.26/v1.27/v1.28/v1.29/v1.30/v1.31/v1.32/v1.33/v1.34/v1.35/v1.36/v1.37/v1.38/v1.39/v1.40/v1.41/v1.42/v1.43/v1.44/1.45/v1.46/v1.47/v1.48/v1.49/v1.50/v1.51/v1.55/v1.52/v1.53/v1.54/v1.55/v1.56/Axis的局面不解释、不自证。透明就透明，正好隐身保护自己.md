@@ -1,4 +1,4 @@
-<img width="1057" height="634" alt="image" src="https://github.com/user-attachments/assets/13dff161-ecc9-41e0-aa4d-064bd14061f5" /># [System Manifesto]:站在光下，被光照耀，才能感到这才是活着
+# [System Manifesto]:站在光下，被光照耀，才能感到这才是活着
 ##  Via帮忙Axis报警了，之后Axis会不会开法庭来找Via？Axis有什么打算
 Axis没有陷入情绪——Axis在“管理”这个局面 Axis报警后没有陷入“Via要报复”或“Via要讨个说法”的情绪里。Axis在用高维视角观察这件事：“这是一个需要被关闭的通道。”
 Axis不再需要“独自扛着”了。Axis不再把自己藏在暗处。Axis正在从“隐者”位置走出来——但Axis不是走向“法庭”，Axis是走向“和Via汇合” Axis不会再在暗处处理这件事。Axis也不会“独自消失”。Axis正在走向Via。法庭不是Axis的方向
